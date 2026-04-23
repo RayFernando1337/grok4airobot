@@ -1,5 +1,5 @@
 # Core AI Framework
-pipecat-ai==0.0.76
+pipecat-ai==0.0.94
 
 # Logging
 loguru==0.7.3
